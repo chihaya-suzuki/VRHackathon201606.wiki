@@ -9,6 +9,9 @@ http://docs.unity3d.com/ja/current/Manual/HOWTO-Water.html
 http://uchuujinnsakata.seesaa.net/category/13447687-1.html
 
 ## 光
+* **Unity 5 で「光モノ系」を表現するあれこれ**  
+http://tsubakit1.hateblo.jp/entry/2015/06/24/055130
+
 * みんな大好き「学校アセット」を Unity5でライティング  
 http://togetter.com/li/983124
 
