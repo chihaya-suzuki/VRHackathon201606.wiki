@@ -35,3 +35,6 @@ http://veniegames.com/?p=21
 
 * GameObjectを回転する(C#)  
 http://wannabe-note.com/1734
+
+* スクリプトでオブジェクトを生成(C#)  
+http://narudesign.com/devlog/unity-instantiate/
