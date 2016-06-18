@@ -13,3 +13,9 @@ http://togetter.com/li/983124
 ## ボタン
 * 【Unity】Xbox360コントローラーの設定<br>
 http://nezil.blog.fc2.com/blog-entry-129.html
+
+##カメラを動かす
+https://github.com/unity3d-jp/FirstTutorial/wiki/3.%E3%82%AB%E3%83%A1%E3%83%A9%E3%82%92%E5%8B%95%E3%81%8B%E3%81%99
+
+##オブジェクトを点滅させるスクリプト
+http://ftvoid.com/blog/post/666
