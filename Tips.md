@@ -19,3 +19,6 @@ https://github.com/unity3d-jp/FirstTutorial/wiki/3.%E3%82%AB%E3%83%A1%E3%83%A9%E
 
 ##オブジェクトを点滅させるスクリプト
 http://ftvoid.com/blog/post/666
+
+##池を練習で作ってみた
+http://uchuujinnsakata.seesaa.net/category/13447687-1.html
