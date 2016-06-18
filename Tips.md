@@ -17,6 +17,8 @@ http://tsubakit1.hateblo.jp/entry/2015/06/24/055130
 http://indie-du.hatenablog.com/entry/2015/06/02/214909
 * Unityのゲーム画面を綺麗にするライティング  
 http://tsubakit1.hateblo.jp/entry/2014/09/14/170753
+* Unity5の世界を暗黒の闇で覆う方法  
+http://tsubakit1.hateblo.jp/entry/2015/03/26/011351
 * みんな大好き「学校アセット」を Unity5でライティング  
 http://togetter.com/li/983124
 
