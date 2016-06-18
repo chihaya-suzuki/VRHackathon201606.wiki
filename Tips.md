@@ -15,6 +15,8 @@ http://uchuujinnsakata.seesaa.net/category/13447687-1.html
 http://tsubakit1.hateblo.jp/entry/2015/06/24/055130
 * Lighting ウインドウの見かた　～基本編～  
 http://indie-du.hatenablog.com/entry/2015/06/02/214909
+* Unityのゲーム画面を綺麗にするライティング  
+http://tsubakit1.hateblo.jp/entry/2014/09/14/170753
 * みんな大好き「学校アセット」を Unity5でライティング  
 http://togetter.com/li/983124
 
