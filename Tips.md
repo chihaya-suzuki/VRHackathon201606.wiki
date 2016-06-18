@@ -25,4 +25,4 @@ https://github.com/unity3d-jp/FirstTutorial/wiki/3.%E3%82%AB%E3%83%A1%E3%83%A9%E
 http://ftvoid.com/blog/post/666
 
 * ふわふわ浮いているようにする
-http://veniegames.com/?p=21
+  http://veniegames.com/?p=21
