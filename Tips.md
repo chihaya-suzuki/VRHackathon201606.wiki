@@ -10,3 +10,6 @@ http://docs.unity3d.com/ja/current/Manual/HOWTO-Water.html
 * みんな大好き「学校アセット」を Unity5でライティング<br>
 http://togetter.com/li/983124
 
+## ボタン
+* 【Unity】Xbox360コントローラーの設定<br>
+http://nezil.blog.fc2.com/blog-entry-129.html
