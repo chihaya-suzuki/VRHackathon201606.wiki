@@ -39,3 +39,5 @@ http://veniegames.com/?p=21
 http://wannabe-note.com/1734
 * スクリプトでオブジェクトを生成(C#)  
 http://narudesign.com/devlog/unity-instantiate/
+* 旗がなびくような布に一定の力を加えるシミュレート(C#)  
+http://docs.unity3d.com/ja/current/ScriptReference/Cloth-externalAcceleration.html
